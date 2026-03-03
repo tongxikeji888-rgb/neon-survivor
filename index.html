@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Neon Survivor (H5)</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="c"></canvas>
+
+    <div id="hud">
+      <div class="row">
+        <div class="pill">HP: <span id="hp">100</span></div>
+        <div class="pill">LV: <span id="lv">1</span> (<span id="xp">0</span>/<span id="xpNeed">10</span>)</div>
+        <div class="pill">K: <span id="kills">0</span></div>
+      </div>
+      <div class="row">
+        <div class="pill">DMG: <span id="dmg">10</span></div>
+        <div class="pill">FR: <span id="fr">4.0</span>/s</div>
+        <div class="pill">SPD: <span id="spd">260</span></div>
+      </div>
+      <div class="hint">WASD/方向键 或 触控摇杆移动｜自动射击｜空格暂停</div>
+    </div>
+
+    <div id="overlay" class="hidden">
+      <div class="card">
+        <h2 id="ovTitle">升级！</h2>
+        <div id="ovDesc" class="desc">选一个强化</div>
+        <div id="choices" class="choices"></div>
+        <div class="tiny">提示：微信里玩时，点选卡片即可继续</div>
+      </div>
+    </div>
+
+    <div id="joystick">
+      <div class="base"></div>
+      <div class="stick"></div>
+    </div>
+
+    <div id="start">
+      <div class="card">
+        <h1>NEON SURVIVOR</h1>
+        <div class="desc">霓虹割草小样：移动 + 自动射击 + 升级</div>
+        <button id="btnStart">开始</button>
+        <div class="tiny">手机：左下摇杆移动｜PC：WASD</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./game.js"></script>
+</body>
+</html>
